@@ -1,0 +1,119 @@
+```
+===========================================================================================================
+                                     2D CAD ASSEMBLY SPECIFICATION DOCUMENT
+===========================================================================================================
+PROJECT: 1:16 SCALE CUSTOM EV PROTOTYPE ASSEMBLY
+CHASSIS BASEPLATE MATERIAL: MATTE WHITE PLA WITH INTEGRATED HEX-HONEYCOMB LATTICE MATRIX
+UNITS OF MEASUREMENT: MILLIMETERS (mm)
+TOLERANCE CLASS: ISO 2768-m (MEDIUM INDUSTRIAL)
+===========================================================================================================
+
+       +---------------------------------------------------------------------------------------------+
+       |                                      OVERALL CHASSIS BOUNDARY                               |
+       |<------------------------------------------ 280.00 mm -------------------------------------->|
+       |                                                                                             |
+    |  +======================================= TOP-DOWN PLAN VIEW ===================================+
+    |  |       \__                                                                           __/     |
+    |  |          \___                                                                   ___/        |
+    |  |              \_________________________________________________________________/            |
+    |  |               |  [O] M3x12 Mounting             [O] M3x12 Mounting             |            |
+    |  |        +------v------+                                       +------v------+   |            |
+    |  |        |             |                                       |             |   |            |
+    |  |        | FRONT WHEEL |<------------- 150.00 mm ------------->| FRONT WHEEL |   |            |
+    |  |        | (SMOOTH)    |            (TRACK WIDTH)              | (SMOOTH)    |   |            |
+    |  |        |Width: 26.0mm|                                       |Width: 26.0mm|   |            |
+    |  |        +-------------+                                       +-------------+   |            |
+    |  |               |                                                     |          |            |
+    |  |               +------------------[ 6mm AXLE ROD ]-------------------+          |            |
+    |  |                                          |                                     |            |
+    |  |                                    +-----v-----+                               |            |
+    |  |                                    | SG90 SERVO|                               |            |
+    |  |                                    |  (STEERING|                               |            |
+    |  |                                    +-----^-----+                               |            |
+    |  |                                          | [O] M3x12 Servo Bracket (2x)        |            |
+    |  |                                          |                                     |            |
+    |  |                           +--------------v--------------+                      |            |
+    |  |                           |  +-----------------------+  |                      |            |
+    |  |                           |  |      ESP32 MCU        |  |                      |            |
+    |  |                           |  |  (30-PIN DEV BOARD)   |  |                      |            |
+    |  |                           |  +-----------------------+  |                      |            |
+    |  |                           |     HALF-SIZE BREADBOARD    |                      |            |
+    |  |                           +--------------^--------------+                      |            |
+    |  |                                          | [O] M3x8 Corner Mount (4x)          |            |
+    |  |                                          |                                     |            |
+    |  |                     +--------------------v--------------------+                |            |
+    |  |                     |  +-----------------------------------+  |                |            |
+    |  |                     |  |      18650 LI-ION CELL (3.7V)     |  |                |            |
+    |  |                     |  +-----------------------------------+  |                |            |
+    |  |                     |  +-----------------------------------+  |                |            |
+    |  |                     |  |      18650 LI-ION CELL (3.7V)     |  |                |            |
+    |  |                     |  +-----------------------------------+  |                |            |
+    |  |                     |        2-SLOT BATTERY HOLDER (7.4V)     |                |            |
+    |  |                     +--------------------^--------------------+                |            |
+    |  |                                          | [O] M3x8 Center Base Mount (2x)     |            |
+    |  |                                          |                                     |            |
+    |  |                                    +-----v-----+                               |            |
+    |  |                                    |   L298N   |                               |            |
+    |  |                                    |   DRIVER  |<--- [ALUMINUM HEATSINK]       |            |
+    |  |                                    +-----^-----+                               |            |
+    |  |                                          | [O] M3x8 PCB Stand Slate (4x)       |            |
+    |  |               ___________________________|___________________________          |            |
+    |  |              /                                                       \         |            |
+    |  |        +----v--------+                                       +----v--------+   |            |
+    |  |        |  YELLOW BO  |                                       |  YELLOW BO  |   |            |
+    |  |        |  DC MOTOR   |                                       |  DC MOTOR   |   |            |
+    |  |        +-------------+                                       +-------------+   |            |
+    |  |        ||===========||                                       ||===========||   |            |
+    |  |        ||REAR WHEEL ||                                       ||REAR WHEEL ||   |            |
+    |  |        || (CHUNKY)  ||                                       || (CHUNKY)  ||   |            |
+    |  |        ||===========||                                       ||===========||   |            |
+    |  |        +------^------+                                       +------^------+   |            |
+    |  |               |                                                     |          |    |
+ 480.00 mm             +--- [O]===[O] M3x30mm ELONGATED CASING BOLTS (4x) ===[O]===[O]--+    |
+    |  |               |       (CLAMPED WITH M3 FLAT WASHERS & HEX NUTS)             |  | 410.00 mm
+    |  |              /_______________________________________________________________\ | (WHEELBASE)
+    |  |             /                                                                 \|            |
+    |  +================================================================================+            |
+    |  |                                                                                |            |
+    |  |  +--------------------------------------------------------------------------+  |            |
+    |  |  | TITLE: 1:16 SCALE CUSTOM EV PROTOTYPE ASSEMBLY                           |  |            |
+    |  |  | DOC TYPE: 2D GENERAL DIMENSION ASSEMBLY DRAWING                          |  |            |
+    |  |  | CHASSIS PATTERN: INTEGRATED HEX-HONEYCOMB LATTICE MATRIX                |  |            |
+    |  |  +--------------------------------------------------------------------------+  |            |
+    v  +================================================================================+            v
+===========================================================================================================
+
+-----------------------------------------------------------------------------------------------------------
+                                   ANNOTATED METRIC DIMENSION REGISTRY
+-----------------------------------------------------------------------------------------------------------
+1. OVERALL CHASSIS DIMENSIONS:
+   * Total Footprint Longitudinal Axis (Length): 480.00 mm
+   * Bare Extruded Chassis Profile (Length): 280.00 mm
+   * Structural Symmetrical Longitudinal Centerline Axis: 0.00 mm (True Datum Center)
+   * Wheelbase Center-to-Center Pitch Axis: 410.00 mm
+   * Front Track Width (Wheel Center Plane Spacing): 150.00 mm
+
+2. SUB-SYSTEM DIMENSIONAL ALLOCATIONS:
+   * Front Low-Friction Wheel Profile Width: 26.00 mm
+   * Front Rigid Structural Steel Steering Rod Axle Diameter: 6.00 mm
+   * 30-Pin ESP32 Module Clearance Footprint Plane: 58.00 mm x 31.00 mm
+   * Hex-Honeycomb Lattice Substrate Thickness: 5.00 mm Nominal
+
+-----------------------------------------------------------------------------------------------------------
+                                FASTENER TORQUE & HOLE PLACEMENT LOG
+-----------------------------------------------------------------------------------------------------------
+[O] M3 METRIC INTERFACE MOUNTING MATRIX MAP:
+===========================================================================================================
+  HOLE SPECIFICATION | COMPONENT TYPE       | BOLT LENGTH | ATTACHED PERIPHERAL BASE ACCESSORY
+===========================================================================================================
+  M3 Clear (3.2mm)   | Pan/Socket Bolt Head | M3 x 8mm    | ESP32 Prototyping Breadboard Corners (4x)
+  M3 Clear (3.2mm)   | Pan/Socket Bolt Head | M3 x 8mm    | L298N H-Bridge Driver PCB Footprint (4x)
+  M3 Clear (3.2mm)   | Pan/Socket Bolt Head | M3 x 8mm    | 2-Slot 18650 Battery Sled Floor (2x)
+  M3 Clear (3.2mm)   | Pan/Socket Bolt Head | M3 x 12mm   | SG90 Servo Chassis Structural Bracket (2x)
+  M3 Clear (3.2mm)   | Through-Hole Bore    | M3 x 30mm   | Yellow BO DC Drive Casing (4x Total Transverse)
+===========================================================================================================
+* MECHANICAL REQUIREMENT: All M3 x 30mm through-hole engine casing mounts require flat steel washers 
+  and matching metric hex locking nuts on the opposing side to isolate 3D-printed PLA wall matrices 
+  from structural stress deformation.
+
+```

@@ -1,0 +1,12 @@
+# Local datasets and machine-specific files
+Data_sets/
+datasets/
+**/*dataset*/
+*.csv
+*.tsv
+*.workspace
+VSPE - for virtual and proteus connection/
+__pycache__/
+*.py[cod]
+dist/
+build/
